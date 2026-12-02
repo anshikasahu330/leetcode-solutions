@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0680-valid-palindrome-ii](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0709-to-lower-case) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## String Matching
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Simulation
 |  |
 | ------- |
@@ -108,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -225,11 +229,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
 | ------- |
@@ -242,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0090-subsets-ii) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
