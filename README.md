@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshikasahu330/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshikasahu330/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0120-triangle) |
 | [0509-fibonacci-number](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0518-coin-change-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Design
 |  |
 | ------- |
