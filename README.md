@@ -36,12 +36,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshikasahu330/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshikasahu330/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Array
 |  |
 | ------- |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2301-match-substring-after-replacement](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -120,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
