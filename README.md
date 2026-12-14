@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Stack
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0048-rotate-image) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Queue
 |  |
 | ------- |
