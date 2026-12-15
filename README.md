@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0048-rotate-image) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Queue
 |  |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anshikasahu330/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -267,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshikasahu330/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
