@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0412-fizz-buzz) |
@@ -353,4 +354,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anshikasahu330/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
